@@ -44,7 +44,7 @@ The [zone maps](https://filmsettools.com/zones) are the part I'm proudest of. Bo
 | **[Futureproof Festival Companion](https://shadewaterlabs.com/projects/futureproof)** 🐟 | Festivalgoers in Vancouver could plan their day and send each other private notes by fish. [Try FishMail](https://shadewaterlabs.com/fishmail) and watch yours swim across the aquarium. |
 | **[Strange Harvest](https://strangeharvestmovie.com/)** 🎬 | Trailers, press, cast and where to watch the film in your part of the world. |
 | **[InkMaster Studio](https://inkmasterstudio.com/)** 🖨️ | Turn artwork into print-ready files in your browser. Optional AI cleanup sends the image to Gemini. [Source](https://github.com/BrinShadewater/Ink-Master-Studio-Web) |
-| **[Lost Hills Online](https://losthills.net)** 🏛️ | The restored municipal web portal of a town that stopped updating in 1997. The Clerk's Office would rather you didn't crawl [the archive](https://github.com/BrinShadewater/Lost-Hills-Web). |
+| **[Lost Hills Online](https://losthills.net)** 🏛️ | A fictional Washington town's municipal network, restored from 1993. The Clerk's Office would rather you didn't crawl [the archive](https://github.com/BrinShadewater/Lost-Hills-Web). |
 | **[Shadewater Labs](https://shadewaterlabs.com/)** ⚗️ | The lab bench. Playable demos, case studies and [the code behind the site](https://github.com/BrinShadewater/Shadewater-Labs-Web). |
 | **[brinshadewater.com](https://brinshadewater.com/)** 🎮 | Streams, plus long-form game and film reviews. |
 
@@ -60,7 +60,7 @@ Speech detection and transcription happen on the machine in front of him. Hermes
 
 The bit that's easy to get wrong is what it means for a robot to *look* at you.
 
-- 📷 **Local awareness is on by default.** River can tell roughly where a face is without identifying the person.
+- 📷 **The standalone supervisor defaults to local awareness.** River can tell roughly where a face is without identifying the person.
 - 👀 **Ask him to look** and he takes one frame for that question.
 - 🔒 **No face recognition. No saved images.**
 
