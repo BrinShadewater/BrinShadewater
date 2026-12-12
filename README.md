@@ -2,9 +2,11 @@
 
 Assistant Director in film and TV by day. Streamer, writer, and compulsive tool-builder by night. Based somewhere between Vancouver and the void. 🌲🌑
 
-I was Producer and 1st AD on **Strange Harvest**, a cosmic-horror mockumentary that got a wide theatrical release. The [official film site](https://strangeharvestmovie.com/#watch) lists where to watch. Most of what I build here comes from the same instinct that makes a good AD: notice how the thing is actually put together, then make the pieces fit.
+I was Producer and 1st AD on **[Strange Harvest](https://strangeharvestmovie.com/#watch)**, a cosmic-horror mockumentary that got a wide theatrical release. I also built the [film's website](https://github.com/BrinShadewater/Strange-Harvest-Web).
 
-I ship under **[Shadewater Labs](https://shadewaterlabs.com/)** ⚗️ — a small studio for web work, games, AI tooling, and creative-technical projects.
+I ship under **[Shadewater Labs](https://shadewaterlabs.com/)** ⚗️. Lately that means keeping an underwater colony alive, checking tomorrow's call sheet and figuring out how to deliver private correspondence by fish.
+
+[Play BrineSpace](https://brinshadewater.itch.io/brinespace) · [Read Data Goblin](https://datagoblin.ca) · [Use Film Set Tools](https://filmsettools.com) · [Browse the open-source tools](https://shadewaterlabs.com/projects#open-source-tools)
 
 ---
 
@@ -14,9 +16,9 @@ I ship under **[Shadewater Labs](https://shadewaterlabs.com/)** ⚗️ — a sma
 
 Who owns the compute, where the data centres draw their electricity and water, what "sovereign AI" actually means when you read the contracts. Every claim in the book has a receipt behind it in a public ledger. If I can't source it, it doesn't ship.
 
-Free to read. No paywall, no signup, no newsletter gate. Licensed CC BY-NC so teachers, journalists, and researchers can actually *use* it — quote it at length, put a chapter in a course pack, translate it. Free to read is not much good if it's illegal to teach. 🧾
+No paywall, no signup, no newsletter gate. The [book is CC BY-NC 4.0](https://github.com/BrinShadewater/Data-Goblin-Web/blob/main/LICENSE-CONTENT.md), so you can put a chapter in a non-commercial course pack with attribution. Free to read is not much good if it's illegal to teach. 🧾
 
-> [`Data-Goblin-Web`](https://github.com/BrinShadewater/Data-Goblin-Web) — the reader
+[Browse by question](https://datagoblin.ca/map) · [Check the receipts](https://datagoblin.ca/receipts) · [Lire en français](https://datagoblin.ca/fr) · [Reader source](https://github.com/BrinShadewater/Data-Goblin-Web)
 
 ---
 
@@ -24,9 +26,11 @@ Free to read. No paywall, no signup, no newsletter gate. Licensed CC BY-NC so te
 
 **[filmsettools.com](https://filmsettools.com)** — the tools I kept wishing I had on set, so I built them.
 
-Ten tools for BC film crew — meal penalties, turnaround, cast hours, overtime, studio-zone boundaries, and what the agreements pay for travel beyond the zone — grounded in the actual union agreements, with the article cited and the working shown. Built for the people who have to answer these questions at 5am with a radio in one hand, because a number you can't defend on set is worse than no number at all.
+Ten tools for BC film crew. At 5am with a radio in one hand, I want to know when I can call an actor back tomorrow. About thirty seconds later, someone is going to ask me where it says that.
 
-The zone maps are the part I'm proudest of: the boundary data is human-sourced from the agreements' own written boundary language, human-reviewed, and guarded by a human-signed golden test set. No AI-generated geography gets to tell a driver where the zone ends. Both zones are now drawn on an interactive map, and every rule on the site has been checked visually against the rendered agreement pages rather than a text extraction.
+The [Call-Sheet Checker](https://filmsettools.com/tools/call-sheet-checker) catches conflicts between turnaround, meals and the rules for minors. The [Clause Finder](https://filmsettools.com/tools/clause-finder) opens the union's PDF at the page I need.
+
+The [zone maps](https://filmsettools.com/zones) are the part I'm proudest of. Both the Vancouver and Greater Victoria boundaries were drawn from the wording in the agreements and checked by hand. No AI-generated geography gets to tell a driver where the zone ends.
 
 *Private repo — the site is the product.*
 
@@ -36,11 +40,12 @@ The zone maps are the part I'm proudest of: the boundary data is human-sourced f
 
 | Project | What it is |
 |---|---|
-| **[BrineSpace](https://brinshadewater.itch.io/brinespace)** 🛰️ | Underwater roguelite station builder. Free Windows 0.4.0 RC1 preview and Mac 0.3.0 alpha available; iPad in testing. |
-| **[Strange Harvest](https://strangeharvestmovie.com/)** 🎬 | Official site for the film. Trailers, press, cast, geo-aware watch paths. |
-| **[Ink Master Studio](https://inkmasterstudio.com/)** 🖨️ | Local-first canvas editor that turns artwork into print-ready files for print-on-demand. Canvas edits stay in your browser. Optional AI cleanup sends the image to Gemini. |
-| **[Lost Hills Online](https://losthills.net)** 🏛️ | The restored municipal web portal of a town that stopped updating in 1997. An in-world archive with records the Clerk's Office would rather you didn't crawl. |
-| **[Shadewater Labs](https://shadewaterlabs.com/)** ⚗️ | The lab bench. Projects, explainers, and proof of the work. |
+| **[BrineSpace](https://brinshadewater.itch.io/brinespace)** 🛰️ | An underwater colony builder where you draft the rooms. Free on Windows and macOS. |
+| **[Futureproof Festival Companion](https://shadewaterlabs.com/projects/futureproof)** 🐟 | Festivalgoers in Vancouver could plan their day and send each other private notes by fish. [Try FishMail](https://shadewaterlabs.com/fishmail) and watch yours swim across the aquarium. |
+| **[Strange Harvest](https://strangeharvestmovie.com/)** 🎬 | Trailers, press, cast and where to watch the film in your part of the world. |
+| **[InkMaster Studio](https://inkmasterstudio.com/)** 🖨️ | Turn artwork into print-ready files in your browser. Optional AI cleanup sends the image to Gemini. [Source](https://github.com/BrinShadewater/Ink-Master-Studio-Web) |
+| **[Lost Hills Online](https://losthills.net)** 🏛️ | The restored municipal web portal of a town that stopped updating in 1997. The Clerk's Office would rather you didn't crawl [the archive](https://github.com/BrinShadewater/Lost-Hills-Web). |
+| **[Shadewater Labs](https://shadewaterlabs.com/)** ⚗️ | The lab bench. Playable demos, case studies and [the code behind the site](https://github.com/BrinShadewater/Shadewater-Labs-Web). |
 | **[brinshadewater.com](https://brinshadewater.com/)** 🎮 | Streams, plus long-form game and film reviews. |
 
 ---
@@ -49,13 +54,15 @@ The zone maps are the part I'm proudest of: the boundary data is human-sourced f
 
 A Reachy Mini on my desk that I am slowly teaching manners.
 
-River hears you locally — voice detection and speech-to-text run on the machine in front of him, not in somebody's cloud. Only *text* leaves the machine. He uses he/him, and he is calm, warm and brief, which took more engineering than the sentence suggests.
+River uses he/him. He's calm, warm and brief, which took more engineering than the sentence suggests.
 
-The part I care most about is the privacy rail, because it is the part that would be easiest to skip:
+Speech detection and transcription happen on the machine in front of him. Hermes gets the transcript. The microphone audio stays local.
 
-- 📷 **The camera stays shut** unless you explicitly ask River to look, and then it is one frame for one question
-- 🚫 **No face recognition, no image retention, no embeddings** — River can tell you a face is present and roughly where, and that is the whole capability
-- 🔒 **Fails closed.** If the privacy mode or the local speech assets are missing, River refuses to start rather than quietly falling back to something chattier
+The bit that's easy to get wrong is what it means for a robot to *look* at you.
+
+- 📷 **Local awareness is on by default.** River can tell roughly where a face is without identifying the person.
+- 👀 **Ask him to look** and he takes one frame for that question.
+- 🔒 **No face recognition. No saved images.**
 
 Local-first robotics is mostly a pile of boring lifecycle bugs wearing a trench coat. Getting the head to stop following you the instant River starts speaking took three attempts.
 
@@ -67,21 +74,21 @@ Local-first robotics is mostly a pile of boring lifecycle bugs wearing a trench 
 
 **[BrineSpace](https://brinshadewater.itch.io/brinespace)** — build the hand you're dealt. Keep the station alive.
 
-An underwater station-restoration roguelite in **Godot 4.7**. You play BRINE, a damaged AI core rebuilding a silent station through room-card drafts, connected modules and hidden synergies. Send mining, construction and salvage drones out to work, recover the station's missing crew, and keep power, oxygen and supplies flowing while leaks, floods and fires complicate the plan.
+You play BRINE, a damaged AI core trying to put an underwater station back together. You draft room cards. You need oxygen. You've drawn a perfectly lovely room that does absolutely nothing about that.
 
-**Windows 0.4.0 RC1 is free to download, with a Mac 0.3.0 alpha also available.** Optional support is welcome. **iPad remains in testing**, with no public download or announced release date.
+Send drones out to mine and salvage, recover the missing crew and work out which rooms do something interesting next to each other. End an expedition and you can spend the Archived Data on blueprints, crew and companions for the next loop.
 
-The published Windows build has **79 room types, 101 pair synergies and 11 multi-room patterns**, plus four recoverable architects and three optional companions. Conclude an expedition to bank Archived Data, then buy blueprints, crew and companions for future loops.
+**Windows 0.5.0** adds the Vessari. Their scouts go after exposed drones, and things can escalate all the way to a boarding. Powered floodlights can drive them off. This is how exterior lighting became a survival mechanic.
 
-**[Play on itch.io](https://brinshadewater.itch.io/brinespace)** · **[Watch the gameplay trailer](https://www.youtube.com/watch?v=Qotx5wmJt7M)** · [Manta Ray devlog](https://brinshadewater.itch.io/brinespace/devlog/1715251/-v030-manta-ray-windows-mac-are-available) · [Code and development notes](https://github.com/BrinShadewater/BrineSpace)
+[Download free on itch.io](https://brinshadewater.itch.io/brinespace) · [Windows release notes](https://brinshadewater.itch.io/brinespace/devlog/1818677/brinespace-050-is-out-on-windows) · [Install guide](https://shadewaterlabs.com/projects/brinespace#brine-download-heading) · [Earlier gameplay trailer](https://www.youtube.com/watch?v=Qotx5wmJt7M) · [Godot 4.7 code and notes](https://github.com/BrinShadewater/BrineSpace)
 
-For fans of Blue Prince's room drafting, The King Is Watching's roguelite resource-management trade-offs, Stacklands' card-driven building, and Oxygen Not Included's colony-survival pressures. BrineSpace takes its own underwater approach, with room synergies and Archived Data progression between expeditions.
+The **macOS 0.4.0 RC1 preview** is signed and notarized. Tested on Apple M4, still untested on physical Intel Macs. iPad is in testing with no public download. The GitHub repo is a code snapshot. You'll need the itch.io build to play.
 
-Still an early-development prototype: large-station performance and longer expeditions remain under evaluation. The Mac alpha has been tested on Apple M4; physical Intel Macs remain untested. Code and docs are public; game media stays local. All rights reserved.
+Curious how the rooms get made? [Here's the Desalination Unit in all four rotations](https://shadewaterlabs.com/projects/brinespace/asset-pipeline). Three doors, four ways round, twelve chances to put a pipe in somebody's way.
 
 > *"The station is quiet. That does not mean it is empty."*
 
-**Project Margot** 🚀 — a dormant private Godot space-game prototype. A file-queue Streamer.bot bridge is intended to put Twitch chatters into the civilian traffic lanes as named ships. The code is preserved for a future return; the viewer flow still needs in-game validation.
+**Project Margot** 🚀 is a private Godot prototype on the shelf. The idea is to put Twitch chatters into the civilian traffic lanes as named ships. The Streamer.bot bridge writes to a queue. I still need to verify the trip from chat to orbit in-game.
 
 ---
 
@@ -91,12 +98,12 @@ All open source, all MIT, all born out of losing an afternoon to the same proble
 
 | Tool | What it does |
 |---|---|
-| **[webp-me-daddy](https://github.com/BrinShadewater/Webp-Me-Daddy-Skill)** 🖼️ | A recipe-driven WebP pipeline. Tell it what the image is *for* — hero, review card, avatar, logo lockup — and it handles sizing, crop intent, responsive variants, metadata, and alt text. Consistent images across a whole site instead of forty slightly different judgement calls. Regrettable name, genuinely useful tool. |
-| **[transparent-gif-loop](https://github.com/BrinShadewater/Transparent-Gif-Loop-Skill)** 🎞️ | For that spinning render you exported onto black, which snaps at the loop and plays about 40% too fast. Strips the matte, eases the seam, retimes it. |
-| **[Shadewater SEO](https://github.com/BrinShadewater/Shadewater-SEO-Skill)** 🔍 | SEO audits that show their working. Evidence first, reasoning second, then fixes an agent can actually implement — not another "your meta description is too long". |
-| **[Game Asset Pipeline](https://github.com/BrinShadewater/Shadewater-Game-Asset-Pipeline)** 🌊 | Three agent skills and six offline Python helpers for consistent game art, sprite sheets, transparency and source tracking. Built while making BrineSpace. |
-| **[Agent Memory Starter](https://github.com/BrinShadewater/Agent-Memory-Starter)** 🧠 | A memory vault for coding agents that ships completely empty. The hard part isn't storing what an agent learned — it's stopping the store filling with stale facts. |
-| **[Lucid Sheep](https://github.com/BrinShadewater/Lucid-Sheep-Skill)** 🐑 | An open-source kit for a private idea exchange. Friends' agents trade distilled lessons, review the evidence, and ask a human before they build anything. |
+| **[webp-me-daddy](https://github.com/BrinShadewater/Webp-Me-Daddy-Skill)** 🖼️ | Tell it the image is a hero, a review card or an avatar. It handles sizing, crops, responsive variants and alt text. [One image, four widths](https://shadewaterlabs.com/projects/webp-example). Regrettable name, genuinely useful tool. |
+| **[transparent-gif-loop](https://github.com/BrinShadewater/Transparent-Gif-Loop-Skill)** 🎞️ | For that spinning render you exported onto black, which snaps at the loop and plays about 40% too fast. Strips the matte, eases the seam and exports a transparent animated WebP. |
+| **[Shadewater SEO](https://github.com/BrinShadewater/Shadewater-SEO-Skill)** 🔍 | SEO audits that show their working. [Try two checks](https://shadewaterlabs.com/projects/seo-audit-example) to see what a crawler can actually reach. |
+| **[Game Asset Pipeline](https://github.com/BrinShadewater/Shadewater-Game-Asset-Pipeline)** 🌊 | Three agent skills and six offline Python helpers for keeping characters recognisable and doorways connected to the rooms they allegedly serve. Built while making BrineSpace. |
+| **[Agent Memory Starter](https://github.com/BrinShadewater/Agent-Memory-Starter)** 🧠 | A memory vault for coding agents that ships completely empty. The hard part is keeping stale facts out of it. |
+| **[Lucid Sheep](https://github.com/BrinShadewater/Lucid-Sheep-Skill)** 🐑 | A private idea exchange for friends' agents. They share lessons, compare evidence and ask a human before building anything. Runnable code stays out of the exchange. |
 
 ---
 
@@ -104,7 +111,9 @@ All open source, all MIT, all born out of losing an afternoon to the same proble
 
 Receipts over vibes. If a claim matters, it gets a source. If a tool is worth using twice, it gets documented well enough that future-me doesn't have to reverse-engineer it.
 
-I build with coding agents, and most of what I have learned is about **memory and guardrails** rather than prompting: a fact that can change does not belong in a note, an enumerated list rots the moment something moves, and a check that cries wolf is a check nobody reads. Three of the tools above exist because I got that wrong first.
+I build with coding agents. Most of what I've learned the hard way comes down to memory. A fact that can change needs a way to check it again. An enumerated list rots the moment something moves. A check that cries wolf is a check nobody reads.
+
+Sometimes the fix belongs upstream. [This one in Hermes Agent](https://github.com/NousResearch/hermes-agent/pull/76050) makes the Discord bot leave voice chat before it shuts down. Manners again.
 
 I like projects that sit on a seam — film and software, archive and fiction, research and craft. Most of the list above is one of those.
 
