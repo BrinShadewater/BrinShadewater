@@ -1,16 +1,16 @@
 # Hey — I'm Brin 👋
 
-I’m an Assistant Director in film and TV in Vancouver. At [Shadewater Labs](https://shadewaterlabs.com/) I make games, tools for film crews and the occasional system for [delivering private correspondence by fish](https://shadewaterlabs.com/fishmail).
+I’m a film and TV assistant director in Vancouver. At [Shadewater Labs](https://shadewaterlabs.com/) I make games, tools for film crews and the occasional system for [delivering private correspondence by fish](https://shadewaterlabs.com/fishmail).
 
-**[Play BrineSpace](https://brinshadewater.itch.io/brinespace)** · **[Read Data Goblin](https://datagoblin.ca)** · **[Use Film Set Tools](https://filmsettools.com)** · **[Get in touch](https://shadewaterlabs.com/about#contact)**
+**[Play BrineSpace](https://brinshadewater.itch.io/brinespace)** · **[Read Data Goblin](https://datagoblin.ca)** · **[Film tools](https://filmsettools.com)** · **[Contact](https://shadewaterlabs.com/about#contact)**
 
 ## Things I’ve shipped
 
 **[BrineSpace](https://github.com/BrinShadewater/BrineSpace)** — You’re the damaged AI running an underwater station. You need oxygen. You’ve drawn a perfectly lovely room that does absolutely nothing about that. [Download the game](https://brinshadewater.itch.io/brinespace) or see [how a room gets built](https://shadewaterlabs.com/projects/brinespace/asset-pipeline).
 
-**[Data Goblin](https://github.com/BrinShadewater/Data-Goblin-Web)** — A free [English](https://datagoblin.ca) and [French](https://datagoblin.ca/fr) field guide to AI, power and data in Canada. If I can’t source it, it doesn’t ship. [Check the receipts](https://datagoblin.ca/receipts).
+**[Data Goblin](https://github.com/BrinShadewater/Data-Goblin-Web)** — A free [English](https://datagoblin.ca) and [French](https://datagoblin.ca/fr) field guide to AI, power and data in Canada. [Follow one claim](https://datagoblin.ca/chapter/8?section=the-canadian-specific-carbon-arithmetic&receipt=117#receipt-passage-117) to [the receipts](https://datagoblin.ca/receipts#receipt-117). The goblin insists.
 
-**[Film Set Tools](https://filmsettools.com)** — At 5am with a radio in one hand, I want to know [when I can call an actor back tomorrow](https://filmsettools.com/tools/call-sheet-checker). Thirty seconds later, someone’s going to ask me [where it says that](https://filmsettools.com/tools/clause-finder).
+**[Film Set Tools](https://filmsettools.com)** — At 5am with a radio in one hand, I want to know [when I can call an actor back tomorrow](https://filmsettools.com/tools/cast-turnaround-clock). Thirty seconds later, someone asks [where it says that](https://filmsettools.com/tools/clause-finder).
 
 <details>
 <summary>Try a call sheet with one problem hiding in it</summary>
@@ -23,11 +23,13 @@ Move lunch to **1300** and compare the two results. Then [look up BCCFU 6.01](ht
 
 </details>
 
-I was Producer and 1st AD on **[Strange Harvest](https://strangeharvestmovie.com/#watch)**. I also [built the film’s website](https://github.com/BrinShadewater/Strange-Harvest-Web).
+I was a producer and 1st AD on **[Strange Harvest](https://strangeharvestmovie.com/#watch)**. I also [built the film’s website](https://github.com/BrinShadewater/Strange-Harvest-Web).
 
-## Tools I built because I needed them
+**[InkMaster Studio](https://inkmasterstudio.com/editor)** — [Put a lighthouse on a T-shirt](https://github.com/BrinShadewater/Ink-Master-Studio-Web#one-lighthouse-two-files). One file for the printer, one for the group chat.
 
-Six MIT projects. Each name links to a downloadable ZIP release. [Browse the examples](https://shadewaterlabs.com/projects#open-source-tools).
+## Tools I needed
+
+Six MIT tools. Open a release and grab the ZIP under **Assets**, or [try an example](https://shadewaterlabs.com/projects#open-source-tools).
 
 - [Game Asset Pipeline](https://github.com/BrinShadewater/Shadewater-Game-Asset-Pipeline/releases/latest) keeps doors lined up when a room rotates.
 - [Webp Me Daddy](https://github.com/BrinShadewater/Webp-Me-Daddy-Skill/releases/latest) turns [one image into four widths](https://shadewaterlabs.com/projects/webp-example). Regrettable name, genuinely useful tool.
